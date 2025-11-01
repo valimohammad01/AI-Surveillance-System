@@ -1,0 +1,84 @@
+# Ignore Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and environment files
+env/
+venv/
+venv*/
+ENV/
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+.pytest_cache/
+.coverage
+
+# Dataset and large images (do not push large datasets)
+images/
+images/images/
+
+# Alert logs (images) and generated alerts
+alert_logs/
+
+# Model weights, checkpoints and training runs
+yolov8n.pt
+*.pt
+*.pth
+weights/
+runs/
+suspicious_data/
+suspicious_data/**
+
+# Common model export formats
+*.onnx
+*.tflite
+*.ckpt
+
+# Misc
+*.egg-info/
+dist/
+build/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+demo_behaviour.mp4
+demo_tracking.mp4
+demo_video.mp4
+demo_weapon.mp4
+
+
+
+# IDEs
+.vscode/
+.idea/
+
+# YOLOv8 weights
+*.pt
+
+# Model runs
+suspicious_data/data/runs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Local development settings
+.env
